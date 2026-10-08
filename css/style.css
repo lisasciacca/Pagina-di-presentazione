@@ -102,6 +102,22 @@ main section {
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
+/*Link Torna Su presente sotto ogni sezione*/
+
+.tornaSu {
+    background-color: white;
+    border: 5px solid whitesmoke;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: #1F3D7A;
+}
+
+.tornaSu:hover {
+    background-color: rgb(243, 184, 184);
+}
+
 /*trattino aggiunto*/
 
 main section h2::before {
@@ -166,10 +182,21 @@ figcaption {
 
 /*Esperienze*/
 
-table, tr, td {
+table,
+tr,
+td {
     border: 2px solid black;
     padding: 3px;
     text-align: center;
+}
+
+table {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+table caption {
+    padding: 5px;
 }
 
 td {
@@ -178,7 +205,16 @@ td {
 }
 
 
-/*Progetti*/
+/*Progetti
+Ho ragruppato le classi perchè avevano dei valori in comune che devono restare sempre tali*/
+
+.project-recipe,
+.project-card {
+
+    border-radius: 5px;
+    padding: 7px;
+    margin-bottom: 3%;
+}
 
 .project-recipe {
     background-color: #FBF8EF;
@@ -188,9 +224,13 @@ td {
     background-color: #e9e7e7;
 }
 
+section article:last-of-type {
+    margin-bottom: 5%;
+}
+
 /*NEW content*/
 
-#sezProgetti:first-of-type h3::after {
+section article:first-of-type h3::after {
     content: "NEW";
     display: inline-block;
     padding: 2px 8px;
@@ -255,6 +295,17 @@ button:hover {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
+/*AltriContatti*/
+
+.altriContatti {
+    background-color: #F5F7FB;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    border: 2px solid rgb(243, 184, 184);
+    border-radius: 5px;
+    text-align: center;
+    padding: 30px;
+    font-size: 0.95rem;
+}
 
 /*Footer*/
 
