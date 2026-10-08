@@ -27,7 +27,6 @@ header {
     width: 100%;
     padding: 60px 20px 40px;
     border-bottom: 4px solid #F44A4A;
-
 }
 
 h1 {
@@ -112,6 +111,7 @@ main section {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     text-decoration: none;
     color: #1F3D7A;
+    font-weight: bold;
 }
 
 .tornaSu:hover {
