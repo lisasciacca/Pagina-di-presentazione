@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="standard">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progetti | Lisa Irene Sciacca</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&amp;family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        try { if (localStorage.getItem("tema") === "accessibile") document.documentElement.setAttribute("data-theme", "accessibile"); } catch (e) { }
+    </script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Lisa Irene Sciacca, torna alla home">
+                <img src="img/logo-placeholder.svg" alt="" width="44" height="44">
+            </a>
+            <nav aria-label="Navigazione principale">
+                <ul class="nav-list">
+                    <li><a href="index.html#progetti">Progetti</a></li>
+                    <li><a href="index.html#contatti">Contatti</a></li>
+                </ul>
+            </nav>
+            <div class="header-tools">
+                <button type="button" class="lang-switch" id="langSwitch" aria-label="IT / EN: switch to English" lang="en">
+                    <span data-l="it">IT</span> <span aria-hidden="true">/</span> <span data-l="en">EN</span>
+                </button>
+                <button type="button" class="theme-switch" id="themeSwitch" role="switch" aria-checked="false"
+                    aria-label="Tema accessibilità (alto contrasto)">
+                    <span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span>
+                    <span class="theme-switch-label">Accessibilità</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="section">
+        <div class="container">
+            <h1 class="section-title">Progetti</h1>
+            <p>Questa pagina è in costruzione: presto qui troverai tutti i miei progetti.</p>
+            <a class="btn btn-outline" href="index.html">Torna alla home</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Lisa Irene Sciacca</p>
+    </footer>
+    <!-- Avviso vocale per screen reader quando cambia la lingua -->
+    <p class="sr-only" id="annuncio" role="status" aria-live="polite"></p>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
